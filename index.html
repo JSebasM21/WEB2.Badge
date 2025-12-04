@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sneaker Cards | Diseño Moderno</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header-content">
+            <h1 class="page-title">Sneaker Collection 2024</h1>
+            <p class="subtitle">Badges posicionados con CSS position: absolute</p>
+            <div class="filters">
+                <button class="filter-btn active">Todos</button>
+                <button class="filter-btn">Running</button>
+                <button class="filter-btn">Urban</button>
+                <button class="filter-btn">Lifestyle</button>
+            </div>
+        </div>
+        
+        <div class="cards-grid">
+            <!-- Card 1: Badge esquina superior derecha -->
+            <div class="card">
+                <span class="badge badge-new">NUEVO</span>
+                <div class="card-image">
+                    <img src="https://www.sportline.com.sv/media/catalog/product/5/5/553558-161_phsrh000-1000.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=244&width=240&canvas=240:244&format=jpeg&dpr=2" 
+                         alt="Nike Air Max"
+                         onerror="this.src='https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&auto=format&fit=crop'">
+                    <div class="image-overlay">
+                        <i class="fas fa-expand-arrows-alt"></i>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="brand-tag">
+                        <i class="fab fa-nike"></i>
+                        <span>NIKE</span>
+                    </div>
+                    <h3 class="card-title">Air Max 270 React</h3>
+                    <p class="card-description">
+                        Tecnología React y unidad Air Max para máximo confort y amortiguación. 
+                        Diseño moderno y colores vibrantes.
+                    </p>
+                    <div class="card-footer">
+                        <div class="price-section">
+                            <span class="price">$149.99</span>
+                            <span class="old-price">$179.99</span>
+                        </div>
+                        <button class="btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Comprar</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Badge con descuento -->
+            <div class="card">
+                <span class="badge badge-discount">-25%</span>
+                <div class="card-image">
+                    <img src="https://www.sportline.com.sv/media/catalog/product/d/v/dv1307-180_phsrh000-1000.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=244&width=240&canvas=240:244&format=jpeg&dpr=2" 
+                         alt="Adidas Ultraboost"
+                         onerror="this.src='https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=800&auto=format&fit=crop'">
+                    <div class="image-overlay">
+                        <i class="fas fa-expand-arrows-alt"></i>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="brand-tag">
+                        <i class="fab fa-adidas"></i>
+                        <span>ADIDAS</span>
+                    </div>
+                    <h3 class="card-title">Ultraboost 22 DNA</h3>
+                    <p class="card-description">
+                        Tecnología Boost más avanzada con Primeblue, material reciclado. 
+                        Máximo retorno de energía.
+                    </p>
+                    <div class="card-footer">
+                        <div class="price-section">
+                            <span class="price">$169.99</span>
+                            <span class="old-price">$199.99</span>
+                        </div>
+                        <button class="btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Comprar</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Badge de oferta -->
+            <div class="card">
+                <span class="badge badge-hot">HOT</span>
+                <div class="card-image">
+                    <img src="https://www.sportline.com.sv/media/catalog/product/d/x/dx0054-805-phsrh000-2000.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=244&width=240&canvas=240:244&format=jpeg&dpr=2" 
+                         alt="Puma RS-X"
+                         onerror="this.src='https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&auto=format&fit=crop'">
+                    <div class="image-overlay">
+                        <i class="fas fa-expand-arrows-alt"></i>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="brand-tag">
+                        <i class="fas fa-paw"></i>
+                        <span>PUMA</span>
+                    </div>
+                    <h3 class="card-title">RS-X Reinvention</h3>
+                    <p class="card-description">
+                        Diseño audaz y futurista inspirado en los 80s. Perfectas para 
+                        destacar en el streetwear urbano.
+                    </p>
+                    <div class="card-footer">
+                        <div class="price-section">
+                            <span class="price">$129.99</span>
+                        </div>
+                        <button class="btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Comprar</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4: Badge de agotándose -->
+            <div class="card">
+                <span class="badge badge-limited">ÚLTIMAS UNIDADES</span>
+                <div class="card-image">
+                    <img src="https://www.sportline.com.sv/media/catalog/product/c/k/ck9246-121_phsrh000-1000.jpeg?optimize=medium&bg-color=255,255,255&fit=bounds&height=244&width=240&canvas=240:244&dpr=2" 
+                         alt="Jordan Retro"
+                         onerror="this.src='https://images.unsplash.com/photo-1610906570948-7e5d5b8249c0?w=800&auto=format&fit=crop'">
+                    <div class="image-overlay">
+                        <i class="fas fa-expand-arrows-alt"></i>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="brand-tag">
+                        <i class="fas fa-basketball-ball"></i>
+                        <span>JORDAN</span>
+                    </div>
+                    <h3 class="card-title">Retro 1 High OG</h3>
+                    <p class="card-description">
+                        Edición especial del clásico Retro 1. Calzado icónico que combina 
+                        historia con estilo moderno.
+                    </p>
+                    <div class="card-footer">
+                        <div class="price-section">
+                            <span class="price">$189.99</span>
+                            <span class="old-price">$279.99</span>
+                        </div>
+                        <button class="btn">
+                            <i class="fas fa-bolt"></i>
+                            <span>Oferta</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5: Badge premium -->
+            <div class="card">
+                <span class="badge badge-premium">PREMIUM</span>
+                <div class="card-image">
+                    <img src="https://www.sportline.com.sv/media/catalog/product/f/n/fn5031-100_phsrh000-1000.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=244&width=240&canvas=240:244&format=jpeg&dpr=2" 
+                         alt="New Balance"
+                         onerror="this.src='https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=800&auto=format&fit=crop'">
+                    <div class="image-overlay">
+                        <i class="fas fa-expand-arrows-alt"></i>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="brand-tag">
+                        <div class="nb-logo">NB</div>
+                        <span>NEW BALANCE</span>
+                    </div>
+                    <h3 class="card-title">990v5 Made in USA</h3>
+                    <p class="card-description">
+                        Artesanía premium 100% hecha en USA. Encap Midsole para máxima 
+                        estabilidad y durabilidad.
+                    </p>
+                    <div class="card-footer">
+                        <div class="price-section">
+                            <span class="price">$199.99</span>
+                        </div>
+                        <button class="btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Comprar</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 6: Badge bestseller -->
+            <div class="card">
+                <span class="badge badge-bestseller">BESTSELLER</span>
+                <div class="card-image">
+                    <img src="https://www.sportline.com.sv/media/catalog/product/f/q/fq1598-010_phsrh000-1000.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=244&width=240&canvas=240:244&format=jpeg&dpr=2" 
+                         alt="Reebok Nano"
+                         onerror="this.src='https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=800&auto=format&fit=crop'">
+                    <div class="image-overlay">
+                        <i class="fas fa-expand-arrows-alt"></i>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="brand-tag">
+                        <i class="fas fa-dumbbell"></i>
+                        <span>REEBOK</span>
+                    </div>
+                    <h3 class="card-title">Nano X1 CrossFit</h3>
+                    <p class="card-description">
+                        Especialmente diseñadas para entrenamiento funcional. Flexweave 
+                        upper y tecnología Floatride Energy.
+                    </p>
+                    <div class="card-footer">
+                        <div class="price-section">
+                            <span class="price">$139.99</span>
+                            <span class="old-price">$159.99</span>
+                        </div>
+                        <button class="btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Comprar</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Info Box -->
+        <div class="info-box">
+            <h3><i class="fas fa-info-circle"></i> Posicionamiento con CSS</h3>
+            <p>Los badges usan <code>position: absolute</code> dentro de cards con <code>position: relative</code> para posicionarse en la esquina superior derecha.</p>
+        </div>
+    </div>
+
+    <!-- Botón flotante -->
+    <button class="floating-btn">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count">6</span>
+    </button>
+</body>
+</html>
